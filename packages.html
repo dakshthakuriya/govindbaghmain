@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Packages | Govind Bagh</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;500;600&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Govind Bagh</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="venues.html">Venue Spaces</a></li>
+                <li><a href="packages.html" class="active">Packages</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button type="button" class="btn btn-gold open-modal">Enquire Now</button>
+    </header>
+
+    <main class="page-padding">
+        <div class="section-title">
+            <h1>Royal Wedding Packages</h1>
+            <p>Carefully curated offerings for your special day.</p>
+        </div>
+
+        <div class="grid-container">
+            <div class="card package-card">
+                <h3>Banquet Hall Booking</h3>
+                <p class="price">₹99,000</p>
+                <hr>
+                <ul class="package-list">
+                    <li>Premium AC Hall Access</li>
+                    <li>800-900 Seating Capacity</li>
+                    <li>Best for Reception/Engagement</li>
+                </ul>
+                <div class="card-actions-col">
+                    <button type="button" class="btn btn-outline-dark open-modal">Check Availability</button>
+                </div>
+            </div>
+
+            <div class="card package-card popular-package">
+                <div class="badge">MOST POPULAR</div>
+                <h3>One-Day Complete Wedding</h3>
+                <p class="price">₹1,50,000</p>
+                <hr>
+                <ul class="package-list">
+                    <li>Grand Garden + Banquet Access</li>
+                    <li>Full 5,000 Guest Capacity</li>
+                    <li>100% Exclusive Booking</li>
+                </ul>
+                <div class="card-actions-col">
+                    <button type="button" class="btn btn-gold open-modal">Check Availability</button>
+                </div>
+            </div>
+
+            <div class="card package-card">
+                <h3>Wedding Garden Booking</h3>
+                <p class="price">₹1,50,000</p>
+                <hr>
+                <ul class="package-list">
+                    <li>Grand Outdoor Celebration</li>
+                    <li>Massive Stage & Decor Space</li>
+                    <li>Open-Air Dining Area</li>
+                </ul>
+                <div class="card-actions-col">
+                    <button type="button" class="btn btn-outline-dark open-modal">Check Availability</button>
+                </div>
+            </div>
+
+            <div class="card package-card">
+                <div class="badge premium-badge">PREMIUM</div>
+                <h3>Three-Day Destination</h3>
+                <p class="price">₹6,00,000</p>
+                <hr>
+                <ul class="package-list">
+                    <li>3 Days Full Property Access</li>
+                    <li>All 10 AC Rooms Included</li>
+                    <li>Perfect for Sangeet to Pheras</li>
+                </ul>
+                <div class="card-actions-col">
+                    <button type="button" class="btn btn-gold open-modal">Check Availability</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Govind Bagh Jaipur. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div id="enquiry-modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-modal" class="close-btn" onclick="document.getElementById('enquiry-modal').classList.add('hidden')">X</span>
+            <h2>Enquire Now</h2>
+            <div id="form-wrapper">
+                <form id="enquiry-form">
+                    <label>Full Name: <input type="text" name="name" required></label>
+                    <label>Phone Number: <input type="number" name="phone" required></label>
+                    <fieldset class="radio-group">
+                        <legend>Event Type:</legend>
+                        <label><input type="radio" name="event" value="Wedding" checked> Wedding</label>
+                        <label><input type="radio" name="event" value="Reception"> Reception</label>
+                    </fieldset>
+                    <label>Expected Date: <input type="text" name="date" required></label>
+                    <label>Expected Guests: <input type="number" name="guests" required></label>
+                    <label>Message / Package Interested: <input type="text" name="message"></label>
+                    <button type="button" id="submit-btn" class="btn btn-gold btn-full">Submit Enquiry</button>
+                </form>
+            </div>
+            <div id="thank-you-msg" class="hidden">
+                <h3>Thank You!</h3>
+                <p>We have received your enquiry. We will call you back within 2 hours.</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

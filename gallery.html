@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Govind Bagh</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;500;600&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Govind Bagh</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="venues.html">Venue Spaces</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button type="button" class="btn btn-gold open-modal">Enquire Now</button>
+    </header>
+
+    <main class="page-padding">
+        <div class="section-title">
+            <h1>Venue Gallery</h1>
+            <p>A glimpse into the grandeur of Govind Bagh.</p>
+        </div>
+
+        <div class="grid-container">
+            <div class="card"><img src="WhatsApp Image 2026-12-06 at 17.07.55 (2).jpeg" alt="Ceiling decor"></div>
+            <div class="card"><img src="WhatsApp Image 2026-12-06 at 17.07.53 (1).jpg" alt="Stage Flamingo"></div>
+            <div class="card"><img src="WhatsApp Image 2026-12-06 at 17.07.54 (2).jpeg" alt="Huge Banquet seating"></div>
+            <div class="card"><img src="WhatsApp Image 2026-12-06 at 17.07.55 (3).jpg" alt="Floral Entrance"></div>
+            <div class="card"><img src="WhatsApp Image 2026-12-06 at 17.07.57.jpeg" alt="Exterior"></div>
+            <div class="card"><img src="WhatsApp Image 2026-12-06 at 17.07.54 (1).jpeg" alt="Luxury Banquet Hall"></div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Govind Bagh Jaipur. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/[TO REPLACE]?text=Hi%20Govind%20Bagh" class="floating-wa">Chat on WhatsApp</a>
+
+    <div id="enquiry-modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-modal" class="close-btn" onclick="document.getElementById('enquiry-modal').classList.add('hidden')">X</span>
+            <h2>Enquire Now</h2>
+            <div id="form-wrapper">
+                <form id="enquiry-form">
+                    <label>Full Name: <input type="text" name="name" required></label>
+                    <label>Phone Number: <input type="number" name="phone" required></label>
+                    <fieldset class="radio-group">
+                        <legend>Event Type:</legend>
+                        <label><input type="radio" name="event" value="Wedding" checked> Wedding</label>
+                        <label><input type="radio" name="event" value="Reception"> Reception</label>
+                    </fieldset>
+                    <label>Expected Date: <input type="text" name="date" required></label>
+                    <label>Expected Guests: <input type="number" name="guests" required></label>
+                    <label>Message / Package Interested: <input type="text" name="message"></label>
+                    <button type="button" id="submit-btn" class="btn btn-gold btn-full">Submit Enquiry</button>
+                </form>
+            </div>
+            <div id="thank-you-msg" class="hidden">
+                <h3>Thank You!</h3>
+                <p>We have received your enquiry. We will call you back within 2 hours.</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
